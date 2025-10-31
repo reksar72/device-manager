@@ -1,0 +1,3 @@
+Id,Name,Type,Status,Price,Rating,UsageCount,CreatedDate,CPU,GPU,RAM
+1,Игровой Пк,Computer,Free,150,5,10,31.10.2025 15:13:48,Intel i7,RTX 3060,16
+2,Playstation 5,GamingConsole,Busy,200,4,5,31.10.2025 15:15:56,AMD Zen 2,RDNA 2,16

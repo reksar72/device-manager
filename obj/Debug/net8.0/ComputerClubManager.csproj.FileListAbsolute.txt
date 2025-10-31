@@ -1,0 +1,15 @@
+C:\Users\Student\source\repos\ComputerClubManager\ComputerClubManager\bin\Debug\net8.0\ComputerClubManager.exe
+C:\Users\Student\source\repos\ComputerClubManager\ComputerClubManager\bin\Debug\net8.0\ComputerClubManager.deps.json
+C:\Users\Student\source\repos\ComputerClubManager\ComputerClubManager\bin\Debug\net8.0\ComputerClubManager.runtimeconfig.json
+C:\Users\Student\source\repos\ComputerClubManager\ComputerClubManager\bin\Debug\net8.0\ComputerClubManager.dll
+C:\Users\Student\source\repos\ComputerClubManager\ComputerClubManager\bin\Debug\net8.0\ComputerClubManager.pdb
+C:\Users\Student\source\repos\ComputerClubManager\ComputerClubManager\obj\Debug\net8.0\ComputerClubManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\source\repos\ComputerClubManager\ComputerClubManager\obj\Debug\net8.0\ComputerClubManager.AssemblyInfoInputs.cache
+C:\Users\Student\source\repos\ComputerClubManager\ComputerClubManager\obj\Debug\net8.0\ComputerClubManager.AssemblyInfo.cs
+C:\Users\Student\source\repos\ComputerClubManager\ComputerClubManager\obj\Debug\net8.0\ComputerClubManager.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\ComputerClubManager\ComputerClubManager\obj\Debug\net8.0\ComputerClubManager.sourcelink.json
+C:\Users\Student\source\repos\ComputerClubManager\ComputerClubManager\obj\Debug\net8.0\ComputerClubManager.dll
+C:\Users\Student\source\repos\ComputerClubManager\ComputerClubManager\obj\Debug\net8.0\refint\ComputerClubManager.dll
+C:\Users\Student\source\repos\ComputerClubManager\ComputerClubManager\obj\Debug\net8.0\ComputerClubManager.pdb
+C:\Users\Student\source\repos\ComputerClubManager\ComputerClubManager\obj\Debug\net8.0\ComputerClubManager.genruntimeconfig.cache
+C:\Users\Student\source\repos\ComputerClubManager\ComputerClubManager\obj\Debug\net8.0\ref\ComputerClubManager.dll
